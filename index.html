@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knowledge Explorer | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">KnowledgeBase</div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="auth.html" id="auth-link">Login</a>
+                <a href="dashboard.html" id="dashboard-link" style="display: none;">Dashboard</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Expert knowledge, <span class="accent">Verified.</span></h1>
+            <p>Discover articles written by contributors and approved by our expert administrators.</p>
+
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Search knowledge base...">
+                <select id="category-filter">
+                    <option value="All">All Categories</option>
+                    <option value="Technical">Technical</option>
+                    <option value="General">General</option>
+                    <option value="Policy">Policy</option>
+                    <option value="HR">HR</option>
+                    <option value="Engineering">Engineering</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="articles-grid" id="published-articles">
+            <!-- Articles will be loaded here via JS -->
+            <div class="loading">Fetching latest knowledge...</div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

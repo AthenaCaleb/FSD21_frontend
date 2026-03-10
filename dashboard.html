@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | KnowledgeBase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">KnowledgeBase</div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <span id="user-display"></span>
+                <button id="logout-btn">Logout</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="dashboard-main">
+        <!-- Contributor Section -->
+        <section id="contributor-view" style="display: none;">
+            <div class="dash-header">
+                <h1>Contributor Hub</h1>
+                <button id="new-article-btn">+ Create New Article</button>
+            </div>
+
+            <div id="article-form-modal" class="modal" style="display: none;">
+                <div class="modal-content">
+                    <h2 id="modal-title">New Submission</h2>
+                    <form id="article-form">
+                        <input type="hidden" id="edit-article-id">
+                        <input type="text" id="article-title" placeholder="Article Title" required>
+                        <select id="article-category">
+                            <option value="General">General</option>
+                            <option value="Technical">Technical</option>
+                            <option value="Policy">Policy</option>
+                            <option value="HR">HR</option>
+                            <option value="Engineering">Engineering</option>
+                        </select>
+                        <textarea id="article-content" placeholder="Knowledge content starts here..."
+                            required></textarea>
+                        <div class="modal-actions">
+                            <button type="button" id="close-modal">Cancel</button>
+                            <button type="submit" class="btn-primary" id="submit-btn">Submit for Review</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <h3>My Submissions</h3>
+            <div class="article-list" id="my-articles"></div>
+
+            <h3>My Bookmarks</h3>
+            <div class="article-list" id="my-bookmarks"></div>
+        </section>
+
+        <!-- Admin Section -->
+        <section id="admin-view" style="display: none;">
+            <h1>Administrator Center</h1>
+            <h3>Pending Reviews</h3>
+            <div class="article-list" id="pending-articles"></div>
+
+            <h3>My Bookmarks</h3>
+            <div class="article-list" id="admin-bookmarks"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
